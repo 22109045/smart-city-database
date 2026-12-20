@@ -246,3 +246,4 @@ SELECT TO_CHAR(created_at, 'YYYY-MM') AS month,
 FROM service_requests
 GROUP BY month
 ORDER BY month;
+
